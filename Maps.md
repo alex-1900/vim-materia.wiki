@@ -24,6 +24,23 @@
 | `<leader>u` | Toggle the undo-tree panel | `:UndotreeToggle` | [undotree](https://github.com/mbbill/undotree) |
 |  |  |  |  |
 | `<Leader>tn` | Create a new terminal | `:FloatermNew` | [vim-floaterm](https://github.com/voldikss/vim-floaterm) |
-| `<Leader>tn` | Create a new terminal | `:FloatermNew` | [vim-floaterm](https://github.com/voldikss/vim-floaterm) |
-| `<Leader>tn` | Create a new terminal | `:FloatermNew` | [vim-floaterm](https://github.com/voldikss/vim-floaterm) |
-
+| `<Leader>th` | Previous terminal | `:FloatermPrev` | [vim-floaterm](https://github.com/voldikss/vim-floaterm) |
+| `<Leader>tl` | Next terminal | `:FloatermNext` | [vim-floaterm](https://github.com/voldikss/vim-floaterm) |
+| `<Leader>tt` | Toggle a terminal | `:FloatermToggle` | [vim-floaterm](https://github.com/voldikss/vim-floaterm) |
+| `<Leader>tk` | Kill a terminal | `:FloatermKill` | [vim-floaterm](https://github.com/voldikss/vim-floaterm) |
+|  |  |  |  |
+| `<leader>gg` | opens a summary window with dirty files and unpushed and unpulled commits. | `:Git reflog` | [vim-fugitive](https://github.com/tpope/vim-fugitive) |
+| `<leader>gd` | `git diff` for current buffer. | `:Git diff` | [vim-fugitive](https://github.com/tpope/vim-fugitive) |
+| `<leader>gl` | `git log` | `:Git log` | [vim-fugitive](https://github.com/tpope/vim-fugitive) |
+| `<leader>gr` | `git reflog` | `:Git reflog` | [vim-fugitive](https://github.com/tpope/vim-fugitive) |
+|  |  |  |  |
+| `<leader>v` | Toggle vista view window. | `:Vista!!` | [vista.vim](https://github.com/liuchengxu/vista.vim) |
+| `<leader>fv` | Search tags/symbols generated from EXECUTIVE. | `:Vista finder` | [vista.vim](https://github.com/liuchengxu/vista.vim) |
+|  |  |  |  |
+| `<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
+| (Visual)`<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
+| `<leader>al` | Toggle hlsearch. | `:set hlsearch! hlsearch?` | System |
+| `<C-h>` | Go to previous buffer in buffer list. | `:bp!` | System |
+| `<C-l>` | Go to next buffer in buffer list. | `:bn!` | System |
+| `<C-0>` | Unload current buffer. | `:bd` | System |
+| `<F6>` | Toggle menu bar and tabbar. | ... | System |
