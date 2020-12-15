@@ -1,4 +1,4 @@
-| Map | Comment | Commands | Dependencies |
+| Mapping | Comment | Commands | Dependencies |
 | -------- | ------ | ------ | ------ |
 | `[count]<leader>cc` | Comment out the current line or text selected in visual mode. | `:NERDCommenterComment` | [nerdcommenter](https://github.com/preservim/nerdcommenter) |
 | `[count]<leader>cn` | Same as cc but forces nesting. | `:NERDCommenterNested` | [nerdcommenter](https://github.com/preservim/nerdcommenter) |
