@@ -54,6 +54,9 @@
 | `<leader>ll` | Toggle Limelight | `:Limelight!! 1` | [limelight.vim](https://github.com/junegunn/limelight.vim) |
 | `<leader>l[0~9]` | Turn Limelight on with coefficient | `:Limelight [0.0 ~ 0.9]` | [limelight.vim](https://github.com/junegunn/limelight.vim) |
 |  |  |  |  |
+| `ga[select actions]` | Start EasyAlign command (ga) for select actions (i.e. `gaip``gaap`) | `:EasyAlign` | [vim-easy-align](https://github.com/junegunn/vim-easy-align) |
+| (Visual)`ga` | Start EasyAlign command (ga) for selected lines | `:EasyAlign` | [vim-easy-align](https://github.com/junegunn/vim-easy-align) |
+|  |  |  |  |
 | `<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
 | (Visual)`<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
 | `<leader>al` | Toggle hlsearch. | `:set hlsearch! hlsearch?` | System |
