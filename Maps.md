@@ -37,6 +37,22 @@
 | `<leader>v` | Toggle vista view window. | `:Vista!!` | [vista.vim](https://github.com/liuchengxu/vista.vim) |
 | `<leader>fv` | Search tags/symbols generated from EXECUTIVE. | `:Vista finder` | [vista.vim](https://github.com/liuchengxu/vista.vim) |
 |  |  |  |  |
+| `<space>d` | To code navigation. | `<Plug>(coc-definition)` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>r` | Find code references. | `<Plug>(coc-references)` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| (Visual)`<space>cf` | Formatting selected code. | `<Plug>(coc-format-selected)` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>cf` | Formatting codes. | `<Plug>(coc-format-selected)` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>cv` | Apply AutoFix to problem on the current line. | `<Plug>(coc-fix-current)` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+
+| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+
+|  |  |  |  |
 | `<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
 | (Visual)`<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
 | `<leader>al` | Toggle hlsearch. | `:set hlsearch! hlsearch?` | System |
