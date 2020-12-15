@@ -43,15 +43,13 @@
 | `<space>cf` | Formatting codes. | `<Plug>(coc-format-selected)` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
 | `<space>cv` | Apply AutoFix to problem on the current line. | `<Plug>(coc-fix-current)` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
 | `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
-
-| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
-| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
-| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
-| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
-| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
-| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
-| `<space>ca` | Show all diagnostics. | `:<C-u>CocList diagnostics` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
-
+| `<space>ce` | Manage extensions. | `:<C-u>CocList extensions` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>cc` | Show commands. | `:<C-u>CocList commands` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>co` | Find symbol of current document. | `:<C-u>CocList outline` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>cs` | Search workspace symbols. | `:<C-u>CocList -I symbols` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>cj` | Do default action for next item. | `:<C-u>CocNext` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>ck` | Do default action for previous item. | `:<C-u>CocPrev` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
+| `<space>cp` | Resume latest coc list. | `:<C-u>CocListResume` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
 |  |  |  |  |
 | `<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
 | (Visual)`<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
