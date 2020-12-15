@@ -4,3 +4,5 @@ Welcome to the vim-automemories wiki!
 <!-- TOC GFM -->
 
 * [Mappings](https://github.com/speed-sonic/vim-automemories/wiki/Mappings)
+
+<!-- /TOC -->
