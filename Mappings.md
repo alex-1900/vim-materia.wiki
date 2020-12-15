@@ -51,6 +51,9 @@
 | `<space>ck` | Do default action for previous item. | `:<C-u>CocPrev` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
 | `<space>cp` | Resume latest coc list. | `:<C-u>CocListResume` | [coc.nvim](https://github.com/neoclide/coc.nvim) |
 |  |  |  |  |
+| `<leader>ll` | Toggle Limelight | `:Limelight!! 1` | [limelight.vim](https://github.com/junegunn/limelight.vim) |
+| `<leader>l[0~9]` | Turn Limelight on with coefficient | `:Limelight [0.0 ~ 0.1]` | [limelight.vim](https://github.com/junegunn/limelight.vim) |
+|  |  |  |  |
 | `<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
 | (Visual)`<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
 | `<leader>al` | Toggle hlsearch. | `:set hlsearch! hlsearch?` | System |
