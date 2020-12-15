@@ -57,6 +57,15 @@
 | `ga[select actions]` | Start EasyAlign command (ga) for select actions (i.e. `gaip` `gaap`) | `:EasyAlign` | [vim-easy-align](https://github.com/junegunn/vim-easy-align) |
 | (Visual)`ga` | Start EasyAlign command (ga) for selected lines | `:EasyAlign` | [vim-easy-align](https://github.com/junegunn/vim-easy-align) |
 |  |  |  |  |
+| `<leader>ws` | Split window. | `:sp<CR>` | System |
+| `<leader>wv` | Split window horizontal. | `:vsp<CR>` | System |
+| `<leader>wh` | Switch left window. | `<C-w>h` | System |
+| `<leader>wl` | Switch right window. | `<C-w>l` | System |
+| `<leader>wj` | Switch bottom window. | `<C-w>j` | System |
+| `<leader>wk` | Switch top window. | `<C-w>k` | System |
+| `<leader>ww` | Switch another window. | `<C-w>w` | System |
+| `<leader>wq` | Close current window. | `<C-w>w` | System |
+|  |  |  |  |
 | `<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
 | (Visual)`<leader>ah` | highlight all occurrences of the current word. | `let @/='\<<C-R>=expand("<cword>")<CR>\>'<CR>:set hlsearch` | System |
 | `<leader>al` | Toggle hlsearch. | `:set hlsearch! hlsearch?` | System |
